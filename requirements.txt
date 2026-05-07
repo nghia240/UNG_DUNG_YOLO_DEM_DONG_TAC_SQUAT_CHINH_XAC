@@ -1,0 +1,36 @@
+# Core
+ultralytics==8.3.0          # YOLO11 (included in ultralytics >= 8.2)
+torch>=2.0.0
+torchvision>=0.15.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Data & Annotation
+Pillow>=10.0.0
+albumentations>=1.3.0       # Augmentation
+roboflow>=1.1.0              # Dataset từ Roboflow
+pycocotools>=2.0.7           # COCO dataset tools
+
+# Visualization & UI
+matplotlib>=3.7.0
+seaborn>=0.12.0
+tqdm>=4.65.0
+
+# Notebook
+jupyter>=1.0.0
+ipywidgets>=8.0.0
+
+# Utilities
+pyyaml>=6.0
+pandas>=2.0.0
+scipy>=1.11.0
+
+# Export
+onnx>=1.14.0
+onnxruntime>=1.16.0
+
+# Logging
+tensorboard>=2.14.0
+
+# Dashboard
+streamlit>=1.25.0

@@ -1,0 +1,15 @@
+# ============================================================
+# Dataset Configuration – YOLO11 Pose (Final Optimized)
+# ============================================================
+
+path: e:/squat_counter_project/squat_counter/dataset
+train: images/train
+val: images/val
+test: 
+
+# Số lớp
+nc: 1
+names: ['person']
+
+# Cấu hình Keypoints
+kpt_shape: [17, 3]
